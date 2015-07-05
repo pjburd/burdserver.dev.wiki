@@ -2,4 +2,4 @@
 
 Currently works well in OSx
 
-Known issues with Ubuntu server and desktop.
+Version 2.0.x has known issues with Ubuntu server and desktop.
