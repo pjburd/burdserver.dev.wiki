@@ -4,9 +4,9 @@ Currently works well in OSx and Ubuntu
 
 ## TODO ##
 
-*Create friendly segmented video tutorials
-*Add page BURDShell documentation pages to WIKI
-
+* Create friendly segmented video tutorials
+* Add page BURDShell documentation pages to WIKI
+ 
 ## Plugin Releases ##
 If anyone ends up making plugins and wish to blend their work. 
 
