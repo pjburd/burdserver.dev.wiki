@@ -6,7 +6,7 @@ Currently works well in OSx and Ubuntu
 
 Create friendly segmented video tutorials
 
-Update wiki to show command tutorial
+Add page BURDShell documentation pages to WIKI
 
 ## Plugin Releases ##
 If anyone ends up making plugins and wish to blend their work. 
