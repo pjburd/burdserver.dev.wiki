@@ -1,8 +1,8 @@
 # BURDServer Wiki
 
-Currently works well in OSx
+Currently works well in OSx and Ubuntu
 
-Version 1.2.x works in Ubuntu Server.
+## Plugin Releases ##
+If anyone ends up making plugins and wish to blend their work. 
 
-Version 2.0.x has known issues with Ubuntu server and desktop.
-
+I'll need to rethink my release strategy.
