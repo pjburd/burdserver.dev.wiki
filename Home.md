@@ -2,6 +2,12 @@
 
 Currently works well in OSx and Ubuntu
 
+## TODO ##
+
+Create friendly segmented video tutorials
+
+Update wiki to show command tutorial
+
 ## Plugin Releases ##
 If anyone ends up making plugins and wish to blend their work. 
 
