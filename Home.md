@@ -1,6 +1,7 @@
 # BURDServer Wiki
 
-Currently works well in OSx and Ubuntu
+## About ##
+Developer platform shell with plugin extendability.
 
 ## TODO ##
 
