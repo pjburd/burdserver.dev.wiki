@@ -14,4 +14,7 @@ If anyone ends up making plugins and wish to blend their work.
 I hope to develop a GIT plugin and release it with that plugin and any future developments will be published to GitHub.
 
 ## Ideas ##
-* vagrant integration boostrap templates to projects
+* vagrant plugin 
+   Add template file "BURDShell/templates/vagrant_boostrap.sh"
+   Add template file "BURDShell/templates/vagrantfile" 
+ Plugin commands "install, remove, list"
