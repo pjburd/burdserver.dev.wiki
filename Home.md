@@ -5,6 +5,7 @@ Developer platform shell with plugin extendability.
 
 ## TODO ##
 * Fix known issues
+* Branch off with GIT
 * Create unit tests
 * Create friendly segmented video tutorials and update Youtube Channel
 * Add page BURDShell documentation pages to WIKI
