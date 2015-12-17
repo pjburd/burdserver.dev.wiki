@@ -17,6 +17,7 @@ I hope to develop a GIT plugin and release it with that plugin and any future de
 
 ## Ideas ##
 * "app get <app>" command to download latest app tar.gz files
+   EXAMPLE : Use this url to get .tar.gz and save it into /apps folder https://files.phpmyadmin.net/phpMyAdmin/4.5.2/phpMyAdmin-4.5.2-all-languages.tar.gz
 * vagrant plugin 
    Add template file "BURDShell/templates/vagrant_boostrap.sh"
    Add template file "BURDShell/templates/vagrantfile" 
